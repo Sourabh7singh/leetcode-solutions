@@ -28,6 +28,7 @@ My LeetCode solutions with explanations. Automatically synced.
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
+| [4020-elevator-requests-i](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/4020-elevator-requests-i) |
 ## Matrix
 |  |
 | ------- |
@@ -36,6 +37,7 @@ My LeetCode solutions with explanations. Automatically synced.
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/0867-transpose-matrix) |
+| [4020-elevator-requests-i](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/4020-elevator-requests-i) |
 ## Hash Table
 |  |
 | ------- |
