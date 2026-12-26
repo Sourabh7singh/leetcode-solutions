@@ -3,7 +3,7 @@ public:
     string restoreString(string s, vector<int>& indices) {
         if(s.size()!=indices.size()) return "";
 
-        string res = s.substr();
+        string res = s;
         for(int i=0;i<indices.size();i++){
             res[indices[i]] = s[i];
         }
