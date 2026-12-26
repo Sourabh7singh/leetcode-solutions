@@ -25,6 +25,7 @@ My LeetCode solutions with explanations. Automatically synced.
 | ------- |
 | [0867-transpose-matrix](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/2248-intersection-of-multiple-arrays) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
@@ -76,5 +77,6 @@ My LeetCode solutions with explanations. Automatically synced.
 ## Math
 |  |
 | ------- |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 <!---LeetCode Topics End-->
