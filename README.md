@@ -12,6 +12,7 @@ My LeetCode solutions with explanations. Automatically synced.
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Binary Tree
@@ -81,4 +82,8 @@ My LeetCode solutions with explanations. Automatically synced.
 | ------- |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sourabh7singh/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
